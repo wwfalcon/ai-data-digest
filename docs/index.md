@@ -10,6 +10,6 @@
 - **微信公众号 · AI**：[https://wwfalcon.github.io/ai-data-digest/wechat-ai.xml](https://wwfalcon.github.io/ai-data-digest/wechat-ai.xml)（近期 71 条）
 - **微信公众号 · 数据管理**：[https://wwfalcon.github.io/ai-data-digest/wechat-data.xml](https://wwfalcon.github.io/ai-data-digest/wechat-data.xml)（近期 9 条）
 
-最近发布日期：2026-11-29
+最近发布日期：2026-11-30
 
 源码与说明见仓库 README。
